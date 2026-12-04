@@ -16,3 +16,6 @@ For this project, a marketing manager asked me to compare in-store sales across 
 4. Who are the top customers in each territory, based on matching customer IDs to rewards IDs in the sales data?
 5. How many transactions happen each month in each product category, and what does monthly revenue by category show about popular products and room for growth?
 6. Where should marketing focus its attention next quarter?
+
+# Self Recorded Presentation Link
+https://drive.google.com/file/d/16m9YEO8fwKmL8n5mRi4_k9SXXjMF-oa0/view?usp=sharing
